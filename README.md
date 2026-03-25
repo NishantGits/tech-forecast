@@ -72,4 +72,4 @@ netlify deploy --prod --dir=dist
 *   **Custom Domains:** Both platforms offer free SSL and easy custom domain setup in their respective dashboards.
 
 ---
-Powered by WeatherAPI. A NASA Space Apps Challenge Project.
+Powered by WeatherAPI. A NASA Space Apps Challenge Project, now Open Source.
